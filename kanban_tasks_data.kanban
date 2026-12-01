@@ -21,14 +21,14 @@
 			"uuid": "83929335-47a1-40b8-a9cb-d034ab80ea86",
 			"title": "Todo",
 			"tasks": [
-				"e2cf69ac-c96d-46f8-9be5-be3c5e9d67e5"
+				"e2cf69ac-c96d-46f8-9be5-be3c5e9d67e5",
+				"565de59f-6e12-4092-abd0-84702a0f2541"
 			]
 		},
 		{
 			"uuid": "c8ef0915-fedf-4a40-8ffe-d61c6f673ac5",
 			"title": "Doing",
 			"tasks": [
-				"d8eefaad-bbfd-4a66-a11d-107aa693a3c4",
 				"619a9443-b211-4390-ad9b-83a8cef43e2e"
 			]
 		},
@@ -36,7 +36,11 @@
 			"uuid": "31f6ddc3-9021-44de-ae34-10d7c45f9509",
 			"title": "Done",
 			"tasks": [
-				"440168aa-7f5f-456e-b58e-2ab306447618"
+				"440168aa-7f5f-456e-b58e-2ab306447618",
+				"d8eefaad-bbfd-4a66-a11d-107aa693a3c4",
+				"5d141ba5-ba9f-4702-a3b9-e0e2f6908910",
+				"d082f1de-0b12-41d0-92ce-ecbdd26c426a",
+				"bdde66c0-40f7-420f-b8a7-bc83966aeedd"
 			]
 		}
 	],
@@ -78,7 +82,35 @@
 		},
 		{
 			"uuid": "619a9443-b211-4390-ad9b-83a8cef43e2e",
-			"title": "Adding movement",
+			"title": "Add flight",
+			"description": "",
+			"category": "38133db2-5c38-4d0d-b870-9a65ad0d1038",
+			"steps": []
+		},
+		{
+			"uuid": "565de59f-6e12-4092-abd0-84702a0f2541",
+			"title": "Explore translation",
+			"description": "",
+			"category": "38133db2-5c38-4d0d-b870-9a65ad0d1038",
+			"steps": []
+		},
+		{
+			"uuid": "bdde66c0-40f7-420f-b8a7-bc83966aeedd",
+			"title": "Add more dialogue",
+			"description": "",
+			"category": "38133db2-5c38-4d0d-b870-9a65ad0d1038",
+			"steps": []
+		},
+		{
+			"uuid": "5d141ba5-ba9f-4702-a3b9-e0e2f6908910",
+			"title": "Import models",
+			"description": "",
+			"category": "38133db2-5c38-4d0d-b870-9a65ad0d1038",
+			"steps": []
+		},
+		{
+			"uuid": "d082f1de-0b12-41d0-92ce-ecbdd26c426a",
+			"title": "Verify addon compatibility",
 			"description": "",
 			"category": "38133db2-5c38-4d0d-b870-9a65ad0d1038",
 			"steps": []

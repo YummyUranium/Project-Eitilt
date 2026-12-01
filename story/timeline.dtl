@@ -1,0 +1,8 @@
+join tutor center [animation="Slide From Left" length="0.3"]
+tutor: Welcome to Project Eitilt! I'm here to teach you everything you need to know.
+tutor: I understand you want to fly to Donegal?
+- Yes!
+	tutor: Excellent! We shall begin immediately.
+- No...
+	tutor: Oh, my apologies. Feel free to take the plane for a spin!
+tutor: First step\: controlling the throttle.
